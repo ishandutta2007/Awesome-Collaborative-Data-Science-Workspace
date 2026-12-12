@@ -1,46 +1,42 @@
-# Awesome-Collaborative-Data-Science-Workspace
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Collaborative Data Science Workspace Banner" width="100%" />
+</p>
 
-## Top Collaborative Data Science Workspace Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace?style=flat-square" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Collaborative Data Science Workspace
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on End-to-End ML Workspaces, Multi-Tenant Compute Environments, Experiment Tracking & Collaborative Analytics*  
+> **Curated Directory of Collaborative Data Science Workspaces, Cloud ML Platforms, Interactive Notebooks & Open-Source MLOps Tools**
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Collaborative Data Science Workspaces**. These platforms unify shared notebooks, reproducible Conda/Docker environments, elastic GPU/Spark clusters, experiment tracking, model registries, and interactive data app publishing for enterprise data science, analytics, and ML engineering teams.
 
+## 📑 Table of Contents
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Collaborative Data Science Workspaces**. These platforms unify shared notebooks, reproducible Conda/Docker environments, elastic GPU/Spark clusters, experiment tracking, model registries, and interactive data app publishing for enterprise data science and ML engineering teams.
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Examples** include Databricks Data Science & Engineering Workspace, Hex, Deepnote, Posit Workbench, Saturn Cloud, Domino Data Lab, Weights & Biases, Google Colab Enterprise, Amazon SageMaker Studio, and Dataiku (the category leaders). 
+The global **Collaborative Data Science & ML Platform** market is estimated at **$15B–$20B+ in 2026**, growing rapidly as enterprises standardize on shared AI/ML development environments, governed data access, and serverless GPU compute. The sector is **moderately concentrated at the top**—with hyperscalers and lakehouse giants (AWS, Google Cloud, Databricks) capturing the majority of enterprise spend—while remaining **vibrantly fragmented in specialized workflows** such as reactive notebooks, experiment tracking, and analytics apps (Hex, Deepnote, marimo, Weights & Biases).
 
+---
 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for Kubernetes-native ML workspaces (`Kubeflow`, `Nebari`), multi-tenant Jupyter orchestration (`JupyterHub`), reactive Python workspaces (`marimo`), experiment tracking (`MLflow`, `ClearML`, `Aim`), and reproducible data pipelines (`DVC`, `Kedro`) — ideal for ML platform teams, research labs, and organizations building sovereign AI/data workspaces.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,172 +51,82 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science workspace featuring real-time multiplayer editing, native SQL blocks, warehouse connectors, and instant dashboard sharing. | Team starts at **$39/editor/mo** billed annually ($49/mo monthly) | **Free forever**: $0; up to 3 editors, unlimited viewers, 5 projects, Basic machines (5 GB RAM, 2 vCPU), 7-day history, ~10 AI completions/mo | **~$80M** Series A valuation (~$24M total funding) |
 | **[Saturn Cloud](https://saturncloud.io)** | Managed cloud data science workspace built around hosted JupyterLab, RStudio, Dask distributed clusters, and on-demand multi-GPU compute. | Hosted Pro pay-as-you-go hourly compute; Dedicated/Enterprise starts around **$1,000/mo** min commitment | **Hosted Free forever**: 30–150 hrs/mo compute on basic CPU/GPU instances; inactive workspaces deleted after 30 days | **~$9.5M** total funding; **~$4.6M** est. annual revenue |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending):
 
-
-
-- **[Kubeflow](https://github.com)**  
-
-  Cloud-native, Kubernetes-based machine learning workspace platform providing multi-user JupyterLab/RStudio notebooks, Katib hyperparameter tuning, and Kubeflow Pipelines.
-
-
-
-- **[JupyterHub](https://github.com)**  
-
-  Foundational multi-user server that spawns, manages, and proxies isolated single-user data science workspaces for teams, enterprises, and universities.
-
-
-
-- **[JupyterLab](https://github.com)**  
-
-  Extensible web-based interactive development environment for notebooks, code, terminals, and data featuring built-in Yjs real-time collaboration (RTC).
-
-
-
-- **[MLflow](https://github.com)**  
-
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Industry-standard open-source platform for managing the end-to-end ML lifecycle, including experiment tracking workspaces, reproducible projects, and a central model registry.
 
-
-
-- **[Nebari](https://github.com)**  
-
-  Opinionated, open-source cloud data science workspace deploying collaborative JupyterHub, Dask Gateway, Argo Workflows, Keycloak SSO, and `conda-store` on Kubernetes.
-
-
-
-- **[ClearML](https://github.com)**  
-
-  Unified open-source MLOps workspace combining experiment manager, remote GPU orchestration agent, data versioning, and automated pipeline execution.
-
-
-
-- **[marimo](https://github.com)**  
-
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive, reproducible Python data science workspace stored as pure `.py` files—eliminating hidden state, enabling clean Git pull requests, and deploying as interactive apps.
 
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+  Git-native data, model, and pipeline versioning system enabling reproducible collaborative ML experiments across shared cloud storage.
 
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+  Cloud-native, Kubernetes-based machine learning workspace platform providing multi-user JupyterLab/RStudio notebooks, Katib hyperparameter tuning, and Kubeflow Pipelines.
 
-- **[DVC (Data Version Control)](https://github.com)**  
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+  Extensible web-based interactive development environment for notebooks, code, terminals, and data featuring built-in Yjs real-time collaboration (RTC).
 
-  Git-native data science workspace tool versioning large datasets, ML models, and reproducible DAG pipelines alongside source code.
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+  Open-source Python framework for creating reproducible, maintainable, and modular data science codebases with built-in pipeline visualization.
 
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+  Foundational multi-user server that spawns, manages, and proxies isolated single-user data science workspaces for teams, enterprises, and universities.
 
+- **[Flyte](https://github.com/flyteorg/flyte)** [![GitHub Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+  Kubernetes-native workflow orchestration platform for building, scaling, and sharing reproducible data and machine learning pipelines.
 
-- **[Flyte](https://github.com)**  
+- **[ClearML](https://github.com/clearml/clearml)** [![GitHub Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
+  Unified open-source MLOps workspace combining experiment manager, remote GPU orchestration agent, data versioning, and automated pipeline execution.
 
-  Scalable, Kubernetes-native workflow and data science orchestration platform providing strongly typed tasks, isolated environments, and full artifact lineage.
+- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+  Extensible MLOps framework for creating portable, production-ready ML pipelines across local notebooks and cloud orchestrators.
 
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+  Opinionated, open-source cloud data science workspace deploying collaborative JupyterHub, Dask Gateway, Argo Workflows, Keycloak SSO, and `conda-store` on Kubernetes.
 
-
-- **[Metaflow](https://github.com)**  
-
-  Human-centric data science workspace framework created by Netflix simplifying local-to-cloud execution, versioning, and GPU scaling for Python/R workflows.
-
-
-
-- **[ZenML](https://github.com)**  
-
-  Extensible open-source MLOps framework standardizing collaborative ML pipelines across local workspaces, cloud orchestrators, and experiment trackers.
-
-
-
-- **[Apache Zeppelin](https://github.com)**  
-
-  Web-based polyglot workspace enabling interactive data ingestion, analytics, and collaborative visualization across Apache Spark, Flink, SQL, Python, and R.
-
-
-
-- **[Aim](https://github.com)**  
-
-  Fast, open-source AI metadata and experiment comparison workspace capable of exploring thousands of high-dimensional training runs, metrics, and system logs.
-
-
-
-- **[Kedro](https://github.com)**  
-
-  Open-source Python framework bringing software engineering best practices, modular pipelines, and visual DAG exploration (`Kedro-Viz`) to team data science projects.
-
-
-
-- **[conda-store](https://github.com)**  
-
-  Enterprise environment management service enabling data science teams to build, share, version, and roll back reproducible Conda/Mamba environments across workspaces.
-
-
-
-- **[Renku (RenkuLab)](https://github.com)**  
-
+- **[Renku (RenkuLab)](https://github.com/SwissDataScienceCenter/renku)** [![GitHub Stars](https://img.shields.io/github/stars/SwissDataScienceCenter/renku?style=social&color=white)](https://github.com/SwissDataScienceCenter/renku/stargazers)  
   Open-source collaborative data science platform combining Jupyter workspaces, Git repositories, Docker environments, and automatic knowledge-graph lineage tracking.
-
-
-
-- **[Guild AI](https://github.com)**  
-
-  Lightweight, zero-instrumentation open-source experiment tracking and workflow runner comparing runs directly from local or shared workspaces.
-
-
-
-- **[StudioML](https://github.com)**  
-
-  Open-source model management framework minimizing boilerplate when organizing, tracking, and scaling deep learning experiments across cloud compute.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Ray & Anyscale Open Source (Ray Train / Ray Tune)](https://github.com)** for scaling distributed Python compute and hyperparameter tuning across workspace clusters.
-
-- **[Dask & Dask Gateway](https://github.com)** for multi-tenant, secure elastic Dask cluster provisioning inside collaborative JupyterHub workspaces.
-
-- **[LakeFS](https://github.com)** and **[MinIO](https://github.com)** for Git-like data branching over S3-compatible object storage backends.
-
-- **[Streamlit](https://github.com)** and **[Gradio](https://github.com)** for turning workspace prototypes into interactive stakeholder web apps.
-
-- **[Jupytext](https://github.com)** and **[nbdime](https://github.com)** for clean Git diffs, code reviews, and conflict resolution in collaborative notebooks.
-
-
-
-**Frameworks for building custom systems**: Combine **Nebari** or **Kubeflow** (multi-tenant workspaces), **MLflow / ClearML** (experiment tracking & model registry), **conda-store** (reproducible environments), and **LakeFS + MinIO** (versioned data lake) for a complete, sovereign enterprise data science workspace.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Multi-tenant data science workspaces execute arbitrary user code and require strict container isolation, RBAC governance, and secret management.
-
-- Self-hosted open-source deployments should enforce SSO authentication (OIDC/OAuth2), idle kernel/GPU culling to control cloud costs, and automated persistent volume backups.
-
-
 
 ---
 
+## 🤝 How to Contribute
 
+1. Fork the repository.
+2. Add or edit entries in `README.md` (follow the existing table/list format).
+3. Include: name, official link, 1–2 sentence description, and pricing/free-tier or GitHub star badge.
+4. Submit a Pull Request with a brief explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Multi-tenant data science workspaces execute arbitrary user code and require strict container isolation, RBAC governance, and secret management.
+- Self-hosted open-source deployments should enforce SSO authentication (OIDC/OAuth2), idle kernel/GPU culling to control cloud costs, and automated persistent volume backups.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Collaborative-Data-Science-Workspace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Collaborative-Data-Science-Workspace&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Collaborative Data Science Workspace**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your data science & ML engineering peers
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for data scientists, ML engineers, platform architects, and research teams.**
