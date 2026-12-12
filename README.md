@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Data Science & Engineering Workspace](https://databricks.com)**  
-
-  Unified cloud data and AI workspace integrating collaborative multi-language notebooks, Unity Catalog governance, MLflow experiment tracking, and serverless Spark/GPU compute.
-
-
-
-- **[Amazon SageMaker Studio](https://amazon.com)**  
-
-  Comprehensive cloud ML IDE and collaborative workspace offering shared JupyterLab spaces, automated MLOps pipelines, feature stores, and elastic GPU instances.
-
-
-
-- **[Google Colab Enterprise](https://google.com)**  
-
-  Managed collaborative data science workspace on Google Cloud combining Colab's interactive interface with enterprise IAM, BigQuery integration, and dedicated GPUs/TPUs.
-
-
-
-- **[Domino Data Lab](https://domino.ai)**  
-
-  Enterprise AI and data science workspace platform providing centralized compute orchestration, reproducible environments, model governance, and collaborative project hubs.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative "Everyday AI" workspace uniting visual data preparation workflows, Python/R/SQL coding notebooks, AutoML, and governed production deployment.
-
-
-
-- **[Posit Workbench](https://posit.co)**  
-
-  Enterprise data science workspace giving teams centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code backed by scalable cluster compute.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative analytics workspace combining chained SQL and Python notebooks, reactive dependency graphs, AI assistance, and interactive published data apps.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data science workspace featuring real-time multiplayer editing, native SQL blocks, warehouse connectors, and instant dashboard sharing.
-
-
-
-- **[Weights & Biases (W&B Workspaces)](https://wandb.ai)**  
-
-  AI developer platform offering collaborative experiment tracking workspaces, interactive model evaluation reports, artifact versioning, and sweep orchestration.
-
-
-
-- **[Saturn Cloud](https://saturncloud.io)**  
-
-  Managed cloud data science workspace built around hosted JupyterLab, RStudio, Dask distributed clusters, and on-demand multi-GPU compute.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon SageMaker Studio](https://amazon.com)** | Comprehensive cloud ML IDE and collaborative workspace offering shared JupyterLab spaces, automated MLOps pipelines, feature stores, and elastic GPU instances. | Starts at **$0.05/hr** (`ml.t3.medium` notebook instance) + ~$0.14/GB-mo EBS storage | **2-month free tier**: 250 hrs/mo of `ml.t3.medium` notebooks; 20 MB metadata storage, 4,000 API requests/mo | **~$2.70T–$2.75T** market cap (Amazon); AWS **~$184B** ARR |
+| **[Google Colab Enterprise](https://google.com)** | Managed collaborative data science workspace on Google Cloud combining Colab's interactive interface with enterprise IAM, BigQuery integration, and dedicated GPUs/TPUs. | Consumer Pro starts at **$9.99/mo** (100 Compute Units); Enterprise billed pay-as-you-go for GCP VMs (e.g., E2/N2 CPUs + GPUs) | **Free forever (standard Colab)**: Basic CPUs & occasional shared GPUs/TPUs; 12-hr max session, strict idle timeouts | **~$2T+** market cap (Alphabet / Google Cloud) |
+| **[Databricks Data Science & Engineering Workspace](https://databricks.com)** | Unified cloud data and AI workspace integrating collaborative multi-language notebooks, Unity Catalog governance, MLflow experiment tracking, and serverless Spark/GPU compute. | Starts at **$0.15–$0.40+ per DBU** (plus cloud VM/storage costs on classic compute) | **14-day free trial** (Premium DBUs); **Free Edition**: non-commercial use only, 1 small SQL warehouse, max 5 concurrent job tasks, no R/Scala | **$190B** valuation; **$7B+** ARR |
+| **[Dataiku](https://dataiku.com)** | Collaborative "Everyday AI" workspace uniting visual data preparation workflows, Python/R/SQL coding notebooks, AutoML, and governed production deployment. | Enterprise plans est. starting around **$4,000/mo** (~$50,000/yr) | **14-day Cloud free trial** (excludes Dataiku Govern & LLM Mesh); **Free Edition (self-hosted)** for local/non-production use without multi-user collaboration | **$3.7B** valuation; **$350M+** ARR |
+| **[Hex](https://hex.tech)** | Collaborative analytics workspace combining chained SQL and Python notebooks, reactive dependency graphs, AI assistance, and interactive published data apps. | Professional starts at **$36/editor/mo**; Team starts at **$75/editor/mo** | **Community (Free forever)**: $0; up to 3 editors, small shared compute, 7-day version history, no scheduled runs | **~$1.2B** valuation |
+| **[Weights & Biases (W&B Workspaces)](https://wandb.ai)** | AI developer platform offering collaborative experiment tracking workspaces, interactive model evaluation reports, artifact versioning, and sweep orchestration. | Pro starts at **$60/mo** (for teams <50 employees) | **Free forever**: $0; up to 5 model seats, 5 GB storage/mo, 1 GB Weave data ingestion/mo, community support | **~$1.03B** acquisition by CoreWeave ($1.25B prior valuation); **~$60M–$65M** ARR |
+| **[Domino Data Lab](https://domino.ai)** | Enterprise AI and data science workspace platform providing centralized compute orchestration, reproducible environments, model governance, and collaborative project hubs. | Enterprise annual contracts (Domino Cloud/Premium/Enterprise; custom quote, typically ~$50k+/yr) | **No public free tier or self-serve trial**; requires sales-led PoC/demo | **~$400M–$800M** est. valuation; **~$22M–$83M** est. ARR |
+| **[Posit Workbench](https://posit.co)** | Enterprise data science workspace giving teams centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code backed by scalable cluster compute. | Annual named-user subscriptions (Basic tier supports up to 10 developers / 50 viewers; SMB discount for <$5M revenue) | **30-day evaluation trial** via sales or cloud marketplaces (BYOL; underlying cloud VM costs apply); **RStudio Desktop/Positron** free & open-source | **~$175M** total funding (private PBC; valuation/revenue undisclosed) |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science workspace featuring real-time multiplayer editing, native SQL blocks, warehouse connectors, and instant dashboard sharing. | Team starts at **$39/editor/mo** billed annually ($49/mo monthly) | **Free forever**: $0; up to 3 editors, unlimited viewers, 5 projects, Basic machines (5 GB RAM, 2 vCPU), 7-day history, ~10 AI completions/mo | **~$80M** Series A valuation (~$24M total funding) |
+| **[Saturn Cloud](https://saturncloud.io)** | Managed cloud data science workspace built around hosted JupyterLab, RStudio, Dask distributed clusters, and on-demand multi-GPU compute. | Hosted Pro pay-as-you-go hourly compute; Dedicated/Enterprise starts around **$1,000/mo** min commitment | **Hosted Free forever**: 30–150 hrs/mo compute on basic CPU/GPU instances; inactive workspaces deleted after 30 days | **~$9.5M** total funding; **~$4.6M** est. annual revenue |
 
 
 
