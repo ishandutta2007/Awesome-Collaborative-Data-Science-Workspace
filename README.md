@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Collaborative-Data-Science-Workspace?style=flat-square" alt="Last Commit" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -55,42 +55,42 @@ The global **Collaborative Data Science & ML Platform** market is estimated at *
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Industry-standard open-source platform for managing the end-to-end ML lifecycle, including experiment tracking workspaces, reproducible projects, and a central model registry.
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive, reproducible Python data science workspace stored as pure `.py` files—eliminating hidden state, enabling clean Git pull requests, and deploying as interactive apps.
 
-- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Git-native data, model, and pipeline versioning system enabling reproducible collaborative ML experiments across shared cloud storage.
 
-- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Cloud-native, Kubernetes-based machine learning workspace platform providing multi-user JupyterLab/RStudio notebooks, Katib hyperparameter tuning, and Kubeflow Pipelines.
 
-- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
   Extensible web-based interactive development environment for notebooks, code, terminals, and data featuring built-in Yjs real-time collaboration (RTC).
 
-- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub_Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
   Open-source Python framework for creating reproducible, maintainable, and modular data science codebases with built-in pipeline visualization.
 
-- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
   Foundational multi-user server that spawns, manages, and proxies isolated single-user data science workspaces for teams, enterprises, and universities.
 
-- **[Flyte](https://github.com/flyteorg/flyte)** [![GitHub Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
+- **[Flyte](https://github.com/flyteorg/flyte)** [![GitHub_Stars](https://img.shields.io/github/stars/flyteorg/flyte?style=social&color=white)](https://github.com/flyteorg/flyte/stargazers)  
   Kubernetes-native workflow orchestration platform for building, scaling, and sharing reproducible data and machine learning pipelines.
 
-- **[ClearML](https://github.com/clearml/clearml)** [![GitHub Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
+- **[ClearML](https://github.com/clearml/clearml)** [![GitHub_Stars](https://img.shields.io/github/stars/clearml/clearml?style=social&color=white)](https://github.com/clearml/clearml/stargazers)  
   Unified open-source MLOps workspace combining experiment manager, remote GPU orchestration agent, data versioning, and automated pipeline execution.
 
-- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
+- **[ZenML](https://github.com/zenml-io/zenml)** [![GitHub_Stars](https://img.shields.io/github/stars/zenml-io/zenml?style=social&color=white)](https://github.com/zenml-io/zenml/stargazers)  
   Extensible MLOps framework for creating portable, production-ready ML pipelines across local notebooks and cloud orchestrators.
 
-- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub_Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
   Opinionated, open-source cloud data science workspace deploying collaborative JupyterHub, Dask Gateway, Argo Workflows, Keycloak SSO, and `conda-store` on Kubernetes.
 
-- **[Renku (RenkuLab)](https://github.com/SwissDataScienceCenter/renku)** [![GitHub Stars](https://img.shields.io/github/stars/SwissDataScienceCenter/renku?style=social&color=white)](https://github.com/SwissDataScienceCenter/renku/stargazers)  
+- **[Renku (RenkuLab)](https://github.com/SwissDataScienceCenter/renku)** [![GitHub_Stars](https://img.shields.io/github/stars/SwissDataScienceCenter/renku?style=social&color=white)](https://github.com/SwissDataScienceCenter/renku/stargazers)  
   Open-source collaborative data science platform combining Jupyter workspaces, Git repositories, Docker environments, and automatic knowledge-graph lineage tracking.
 
 ---
@@ -99,7 +99,7 @@ Sorted by GitHub stars (descending):
 
 1. Fork the repository.
 2. Add or edit entries in `README.md` (follow the existing table/list format).
-3. Include: name, official link, 1–2 sentence description, and pricing/free-tier or GitHub star badge.
+3. Include: name, official link, 1–2 sentence description, and pricing/free-tier or GitHub Stars_Badge.
 4. Submit a Pull Request with a brief explanation.
 
 ---
